@@ -131,3 +131,54 @@ also i learned about debugging mode and god this is AMAZING for me
 i dont have to keep quitting and rerunning anymore 
 free from the shackles!
 productivity... increased i suppose!
+
+# DEVLOG 13 - 27/11/2026
+
+I refuse to believe that I haven't touched this project in SEVEN DAYS. 
+Well, I'm finally make progress on the testing part 
+
+# DEVLOG 14 - 29/11/2026
+
+I'm back, ready to do more testing. I'm still unfamiliar with red green refactor, but maybe I just need to *do it*
+
+I really wish I was doing engine developemnt over web development
+
+# DEVLOG 15 - 11/12/2026
+
+7 days overdue.
+
+what am i doing ugh this mentally hurts more than words can express
+i havent made any progress in the past 11 days 
+
+# DEVLOG 16 - 19/12/2026
+
+And it's been another 8 days since I last opened this project.
+I've been busy with exams, including a driving exam for the past few days.
+However I'm on medication and let me tell you, this is unreal?
+I'm just, doing stuff? Like what, how is that even possible?
+My head does feel a bit more compressed however, which is annoying, but the voices in my head are relatively quieter
+I sure do hope this isn;t a placebo effect lmao.
+But like, if I say no in my head, my mind doesnt argue much?
+
+Anyways back to this project, I need to get it done within the next 48 hours 
+Treating this like some kind of game jam
+
+what do i need to do today?
+- Create the formal word document
+- Create the tesing class
+- Take relevant screenshots 
+
+
+# DEVLOG 17 - 21/12/2026
+
+Hello again, I only completed the last 2 points from the last devlog
+
+I've created another few tests, and took plenty of screenshots along the way 
+by few i meant 2 tests T-T 
+so far for the tests, I manually typed in each case, i think i'll make a tuple containing each case, and loop through it 
+choosing a tuple since its immutable 
+gonna format it something like (param, expected result)
+
+oh fun fact, vscode won't give you the option to test if theres a small error in your script
+like, i forgot to add a comma in the array of cases, and vscode didn't highlight it, so i was stuck wondering why i wasnt 
+shown the option to test :/
