@@ -2,13 +2,11 @@
 
 {% block title %}
 {# gonna sub in the task title for the tab title#}
-    {{ task[0] }}
+    {{ task['title'] }}
 {% endblock %}
 
 {% block content %}
-    <a href="{{ url_for('home_page')}}"> Return Home </a>
-    <br>
-    <h1> {{ task [0] }} </h1>
-    <h2> {{ task[1] }} </h2>
-    <h2> {{ task[2] }} </h3>   
+    <h1> {{ task ['title'] }} </h1>
+    <h2> {{ task['subject'] }} </h2>
+    <h2> {{ task['desc'] }} </h3>   
 {% endblock %}

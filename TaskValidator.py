@@ -2,11 +2,11 @@ class TaskValidator:
     def __init__(self):
         pass
 
-    def title_length(self, title):
+    def is_title_too_long(self, title):
         if len(title) > 50:
-            return False
+            return True
         else:
-            return True 
+            return False 
 
     # if title consissts of only spaces, strip it and consider it empty
     def is_title_empty(self, title):

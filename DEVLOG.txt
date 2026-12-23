@@ -182,3 +182,55 @@ gonna format it something like (param, expected result)
 oh fun fact, vscode won't give you the option to test if theres a small error in your script
 like, i forgot to add a comma in the array of cases, and vscode didn't highlight it, so i was stuck wondering why i wasnt 
 shown the option to test :/
+
+alright, continuing on after that commit
+i'll try tidy up and add some other required files 
+
+- that word doc i said i'd make yesterday 
+- requirements folder
+- reflection? 
+
+okay, i need to get some functionality going
+
+# DEVLOG 18 - (22/12/2026)
+
+Finished writing up a cheecklist of things that need to be done based on the assignment specs
+i spent most of today figuring out how flask forms work, and i feel confident with my understanding of it 
+its just the requests thing that intrigues me, but for the time being, ill take it at face value
+
+i re read through past devlogs and must say, project is much different from what i started with
+
+okay i've hit a roadblock
+werkzeug.exceptions.BadRequestKeyError
+werkzeug.exceptions.BadRequestKeyError: 400 Bad Request: The browser (or proxy) sent a request that this server could not understand.
+KeyError: 'description'
+
+i dunno
+will try to figure it out in the morning
+
+what????
+so it just hates the word 'description'?????
+i changed the key name to be desc and it just works??
+
+# DEVLOG 19 - (23/12/2026)
+
+HOLY CRAP
+I FIGURED IT OUT!!!
+i understand what went wrong now 
+
+basically, the 'key' name has to match the value you assigned to the 'name' field in the element
+because the name is used as the key
+i am so happy that i figured it out
+
+okay um 
+now i have no idea why my requests arent showing up 
+ok no the post requests are clearly going through 
+the task list isn't being updated though 
+
+oh wait, i think there might be a flaw in my code logic
+because i took the code that validates the task out of conditional, and it works fine
+i'll explicitly state the conditions
+
+OKAY everything works as intended
+still a small bit left to do but for now i can confidently commit all this 
+i can now create and add tasks 

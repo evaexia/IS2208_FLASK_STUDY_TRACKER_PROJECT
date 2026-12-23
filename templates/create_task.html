@@ -6,8 +6,7 @@ Study Tracker - Create Task
 
 {% block content %}
     <h1>Create a new task</h1>
-    <a href="{{ url_for('home_page')}}"> Return Home </a>
-    <br>
+
     <form method="post">
         <h2>Task Title</h2>
         <input type="text" 
@@ -29,7 +28,7 @@ Study Tracker - Create Task
                   placeholder="Describe this task if you want to!"
                   rows="25"
                   cols="75"
-                  > {{ request.form['description'] }}</textarea>
+                  >{{ request.form['desc'] }}</textarea>
         <br>
 
         <button type="submit">Create Task!</button>

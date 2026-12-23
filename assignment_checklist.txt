@@ -1,0 +1,45 @@
+1. Application and Routing
+    > Application actually works
+    > Home Page - yes
+    > Create Page - yes
+    > Task Details Page - yes
+    > Clear GET/POST 
+    > run instructions that can be reproduced
+
+2. Templates
+    > Jinja templates - yes
+    > Shared layout (base.html) - yes
+    > Passing values from python to template - yes
+    > list state - yes
+    > empty state - yes
+    > Navbar - yes
+
+3. Error Handling 
+    > Custom 404 response - yes
+    > correct status codes displayed - ?
+    > helpful error messages - ?
+
+4. Web Forms
+    > Named and labelled fields - yes
+    > valid submission - subjects pending
+    > server-side validation - yes
+    > retained values on errors (error messages?) - no
+    > invalid tasks will not be saved - no
+
+5. Creating unit tests
+    > Meaningful, isolated tests - yes
+    > valid and invalid examples - yes
+    > can be executed independently - yes
+    > readable assertions and results - yes?
+
+6. TDD
+    > Requirements becoming failing tests - yes
+    > Small implementation changes - yes 
+    > passing reruns - yes
+    > refactoring decisions - yes
+    > explained each decision cycle
+
+7. SQL Persistence
+    > safely create and retrieve tasks
+    > reproducible schema/ setup
+    > data persistence 

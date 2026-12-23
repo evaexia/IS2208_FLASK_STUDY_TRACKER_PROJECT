@@ -1,0 +1,42 @@
+for flask and jinja:
+(used most of this tutorial series)
+https://www.digitalocean.com/community/tutorials/how-to-create-your-first-web-application-using-flask-and-python-3
+
+(furthering my understanding of flask)
+https://www.codecademy.com/learn/learn-flask/modules/flask-templates-and-forms/cheatsheet
+
+(this cheatsheet was super useful because i kept forgetting jinja syntax)
+https://devhints.io/jinja
+
+(had a problem with jinja, went googling, found a reddit post that explained what i needed to do)
+https://www.reddit.com/r/learnprogramming/comments/1ewy86r/why_am_i_getting_the_error/
+
+(more resources on jinja)
+https://realpython.com/primer-on-jinja-templating/
+https://jinja.palletsprojects.com/en/stable/templates/
+
+(helped me to figure out why i was getting a bad key error)
+https://www.geeksforgeeks.org/python/python-flask-request-object/
+
+------------------------------------------------------------------
+
+for understanding pytest:
+(got used to the syntax, was pleased that it was simple enough)
+https://realpython.com/courses/test-driven-development-pytest/
+
+(this was from when i was trying to decide between unittest and pytest. ended up picking pytest)
+https://www.geeksforgeeks.org/software-testing/difference-between-pytest-and-unittest/
+
+(as the link suggests, learning pytest)
+https://www.geeksforgeeks.org/python/getting-started-with-pytest/
+
+------------------------------------------------------------------
+
+for the database:
+https://www.geeksforgeeks.org/python/connect-flask-to-a-database-with-flask-sqlalchemy/
+
+------------------------------------------------------------------
+
+for html and css:
+(i hate css)
+https://www.reddit.com/r/css/comments/10vbm4u/when_to_use_padding_vs_margin/

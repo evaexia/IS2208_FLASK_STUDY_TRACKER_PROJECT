@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Document</title>
+        <title>{% block title %}{% endblock %}</title>
         <style>
             @font-face {
                 font-family: OpenSans, Arial;
@@ -13,21 +13,58 @@
             body {
                 font-family: OpenSans, Arial;
             }
-            div {
-                background-color: rgb(187, 187, 187);
-                margin: 5px;
-                padding: 5px;
+            .task-element {
+                background-color: rgb(214, 214, 214);
+                padding: 10px;
+                margin-top: 20px;
+                margin-bottom: 20px;
             }
+            a {
+                color:blue;
+                background-color: rgb(184, 216, 253);
+                font-size: 30px;
+                padding: 10px;
+            }
+
+
+            .alert {
+                padding: 15px;
+                margin: 5px;
+                color:rgb(153, 0, 0);
+                background-color: rgb(255, 156, 156);
+            }
+
+            .navbar {
+                margin-bottom: 30px;
+            }
+
+            .water-bottle {
+                background-color: rgb(63, 128, 189);
+                padding: 20px;
+                color: white;
+            }
+
         </style>
     </head>
     <body>
-        <h1>
-            The Study Tracker
-        </h1>
-        <br>
+        <div class="water-bottle">
+            <h1>
+                The Study Tracker
+            </h1>
+            <div class="navbar">
+                <a href="{{ url_for('home_page')}}">Home</a>
+                <a href="{{ url_for('create_task_page')}}">Create Task</a>
+            </div> 
+        </div>
+        
+        <hr>
         {% block content %} {% endblock %}
         
-        <h3>Made by Evaexia</h3>
-        <h3>For IS2208</h3>
+        <hr>
+        <div class="water-bottle">
+            <h3>Made by Evaexia</h3>
+            <h3>For IS2208</h3>
+        </div>
+        
     </body>
 </html>
